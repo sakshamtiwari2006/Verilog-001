@@ -1,0 +1,97 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+S_0000028c617f2510 .scope module, "sync_rsff" "sync_rsff" 2 1;
+ .timescale 0 0;
+    .port_info 0 /OUTPUT 1 "q";
+    .port_info 1 /OUTPUT 1 "qbar";
+    .port_info 2 /INPUT 1 "set";
+    .port_info 3 /INPUT 1 "reset";
+    .port_info 4 /INPUT 1 "clk";
+    .port_info 5 /INPUT 1 "qprev";
+L_0000028c617f27e0 .functor NOT 1, v0000028c6176edc0_0, C4<0>, C4<0>, C4<0>;
+o0000028c61826fd8 .functor BUFZ 1, C4<z>; HiZ drive
+v0000028c6176dd10_0 .net "clk", 0 0, o0000028c61826fd8;  0 drivers
+v0000028c6176edc0_0 .var "q", 0 0;
+v0000028c6176ee60_0 .net "qbar", 0 0, L_0000028c617f27e0;  1 drivers
+o0000028c61827068 .functor BUFZ 1, C4<z>; HiZ drive
+v0000028c6176ef00_0 .net "qprev", 0 0, o0000028c61827068;  0 drivers
+o0000028c61827098 .functor BUFZ 1, C4<z>; HiZ drive
+v0000028c617f26a0_0 .net "reset", 0 0, o0000028c61827098;  0 drivers
+o0000028c618270c8 .functor BUFZ 1, C4<z>; HiZ drive
+v0000028c617f2740_0 .net "set", 0 0, o0000028c618270c8;  0 drivers
+E_0000028c61825fd0 .event posedge, v0000028c6176dd10_0;
+    .scope S_0000028c617f2510;
+T_0 ;
+    %wait E_0000028c61825fd0;
+    %load/vec4 v0000028c617f2740_0;
+    %pad/u 32;
+    %cmpi/e 0, 0, 32;
+    %flag_get/vec4 4;
+    %jmp/0 T_0.2, 4;
+    %load/vec4 v0000028c617f26a0_0;
+    %pad/u 32;
+    %pushi/vec4 0, 0, 32;
+    %cmp/e;
+    %flag_get/vec4 4;
+    %and;
+T_0.2;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.0, 8;
+    %load/vec4 v0000028c6176ef00_0;
+    %assign/vec4 v0000028c6176edc0_0, 0;
+    %jmp T_0.1;
+T_0.0 ;
+    %load/vec4 v0000028c617f26a0_0;
+    %pad/u 32;
+    %cmpi/e 1, 0, 32;
+    %flag_get/vec4 4;
+    %jmp/0 T_0.5, 4;
+    %load/vec4 v0000028c617f2740_0;
+    %pad/u 32;
+    %pushi/vec4 0, 0, 32;
+    %cmp/e;
+    %flag_get/vec4 4;
+    %and;
+T_0.5;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.3, 8;
+    %pushi/vec4 0, 0, 1;
+    %assign/vec4 v0000028c6176edc0_0, 0;
+    %jmp T_0.4;
+T_0.3 ;
+    %load/vec4 v0000028c617f2740_0;
+    %pad/u 32;
+    %cmpi/e 1, 0, 32;
+    %flag_get/vec4 4;
+    %jmp/0 T_0.8, 4;
+    %load/vec4 v0000028c617f26a0_0;
+    %pad/u 32;
+    %pushi/vec4 0, 0, 32;
+    %cmp/e;
+    %flag_get/vec4 4;
+    %and;
+T_0.8;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.6, 8;
+    %pushi/vec4 1, 0, 1;
+    %assign/vec4 v0000028c6176edc0_0, 0;
+    %jmp T_0.7;
+T_0.6 ;
+    %vpi_call 2 17 "$display", "indeterminant" {0 0 0};
+T_0.7 ;
+T_0.4 ;
+T_0.1 ;
+    %jmp T_0;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 3;
+    "N/A";
+    "<interactive>";
+    "Sync_rsff.v";

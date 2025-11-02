@@ -1,0 +1,174 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+S_00000189ab236420 .scope module, "generate_ex" "generate_ex" 2 1;
+ .timescale 0 0;
+    .port_info 0 /OUTPUT 16 "f";
+    .port_info 1 /INPUT 16 "a";
+    .port_info 2 /INPUT 16 "b";
+P_00000189ab238520 .param/l "n" 0 2 2, +C4<00000000000000000000000000010000>;
+v00000189ab27d280_0 .net *"_ivl_0", 0 0, L_00000189ab236740;  1 drivers
+v00000189ab276940_0 .net *"_ivl_12", 0 0, L_00000189ab2dbac0;  1 drivers
+v00000189ab2770c0_0 .net *"_ivl_16", 0 0, L_00000189ab2dbcf0;  1 drivers
+v00000189ab2773e0_0 .net *"_ivl_20", 0 0, L_00000189ab2dbc80;  1 drivers
+v00000189ab276a80_0 .net *"_ivl_24", 0 0, L_00000189ab2db9e0;  1 drivers
+v00000189ab276bc0_0 .net *"_ivl_28", 0 0, L_00000189ab2dba50;  1 drivers
+v00000189ab276f80_0 .net *"_ivl_32", 0 0, L_00000189ab2db7b0;  1 drivers
+v00000189ab2da730_0 .net *"_ivl_36", 0 0, L_00000189ab2db6d0;  1 drivers
+v00000189ab2db450_0 .net *"_ivl_4", 0 0, L_00000189ab2db900;  1 drivers
+v00000189ab2da910_0 .net *"_ivl_40", 0 0, L_00000189ab2db820;  1 drivers
+v00000189ab2db3b0_0 .net *"_ivl_44", 0 0, L_00000189ab2dbd60;  1 drivers
+v00000189ab2d98d0_0 .net *"_ivl_48", 0 0, L_00000189ab2dbb30;  1 drivers
+v00000189ab2da5f0_0 .net *"_ivl_52", 0 0, L_00000189ab2db660;  1 drivers
+v00000189ab2d9ab0_0 .net *"_ivl_56", 0 0, L_00000189ab2db740;  1 drivers
+v00000189ab2d9650_0 .net *"_ivl_60", 0 0, L_00000189ab2db970;  1 drivers
+v00000189ab2da190_0 .net *"_ivl_8", 0 0, L_00000189ab2db890;  1 drivers
+o00000189ab2878d8 .functor BUFZ 16, C4<zzzzzzzzzzzzzzzz>; HiZ drive
+v00000189ab2daff0_0 .net "a", 15 0, o00000189ab2878d8;  0 drivers
+o00000189ab287908 .functor BUFZ 16, C4<zzzzzzzzzzzzzzzz>; HiZ drive
+v00000189ab2dae10_0 .net "b", 15 0, o00000189ab287908;  0 drivers
+v00000189ab2db270_0 .net "f", 15 0, L_00000189ab2da7d0;  1 drivers
+L_00000189ab2db130 .part o00000189ab2878d8, 0, 1;
+L_00000189ab2d9b50 .part o00000189ab287908, 0, 1;
+L_00000189ab2d9e70 .part o00000189ab2878d8, 1, 1;
+L_00000189ab2d9c90 .part o00000189ab287908, 1, 1;
+L_00000189ab2d9bf0 .part o00000189ab2878d8, 2, 1;
+L_00000189ab2db4f0 .part o00000189ab287908, 2, 1;
+L_00000189ab2da870 .part o00000189ab2878d8, 3, 1;
+L_00000189ab2d9a10 .part o00000189ab287908, 3, 1;
+L_00000189ab2d9f10 .part o00000189ab2878d8, 4, 1;
+L_00000189ab2d96f0 .part o00000189ab287908, 4, 1;
+L_00000189ab2da370 .part o00000189ab2878d8, 5, 1;
+L_00000189ab2d9d30 .part o00000189ab287908, 5, 1;
+L_00000189ab2daaf0 .part o00000189ab2878d8, 6, 1;
+L_00000189ab2da690 .part o00000189ab287908, 6, 1;
+L_00000189ab2db1d0 .part o00000189ab2878d8, 7, 1;
+L_00000189ab2dac30 .part o00000189ab287908, 7, 1;
+L_00000189ab2daa50 .part o00000189ab2878d8, 8, 1;
+L_00000189ab2d9fb0 .part o00000189ab287908, 8, 1;
+L_00000189ab2d9dd0 .part o00000189ab2878d8, 9, 1;
+L_00000189ab2dab90 .part o00000189ab287908, 9, 1;
+L_00000189ab2db310 .part o00000189ab2878d8, 10, 1;
+L_00000189ab2d9790 .part o00000189ab287908, 10, 1;
+L_00000189ab2db090 .part o00000189ab2878d8, 11, 1;
+L_00000189ab2dacd0 .part o00000189ab287908, 11, 1;
+L_00000189ab2d9830 .part o00000189ab2878d8, 12, 1;
+L_00000189ab2d9970 .part o00000189ab287908, 12, 1;
+L_00000189ab2da050 .part o00000189ab2878d8, 13, 1;
+L_00000189ab2da0f0 .part o00000189ab287908, 13, 1;
+L_00000189ab2da550 .part o00000189ab2878d8, 14, 1;
+L_00000189ab2dad70 .part o00000189ab287908, 14, 1;
+LS_00000189ab2da7d0_0_0 .concat8 [ 1 1 1 1], L_00000189ab236740, L_00000189ab2db900, L_00000189ab2db890, L_00000189ab2dbac0;
+LS_00000189ab2da7d0_0_4 .concat8 [ 1 1 1 1], L_00000189ab2dbcf0, L_00000189ab2dbc80, L_00000189ab2db9e0, L_00000189ab2dba50;
+LS_00000189ab2da7d0_0_8 .concat8 [ 1 1 1 1], L_00000189ab2db7b0, L_00000189ab2db6d0, L_00000189ab2db820, L_00000189ab2dbd60;
+LS_00000189ab2da7d0_0_12 .concat8 [ 1 1 1 1], L_00000189ab2dbb30, L_00000189ab2db660, L_00000189ab2db740, L_00000189ab2db970;
+L_00000189ab2da7d0 .concat8 [ 4 4 4 4], LS_00000189ab2da7d0_0_0, LS_00000189ab2da7d0_0_4, LS_00000189ab2da7d0_0_8, LS_00000189ab2da7d0_0_12;
+L_00000189ab2daeb0 .part o00000189ab2878d8, 15, 1;
+L_00000189ab2da230 .part o00000189ab287908, 15, 1;
+S_00000189ab2365b0 .scope generate, "xorlp[0]" "xorlp[0]" 2 7, 2 7 0, S_00000189ab236420;
+ .timescale 0 0;
+P_00000189ab238560 .param/l "p" 0 2 7, +C4<00>;
+L_00000189ab236740 .functor XOR 1, L_00000189ab2db130, L_00000189ab2d9b50, C4<0>, C4<0>;
+v00000189ab27d6e0_0 .net *"_ivl_0", 0 0, L_00000189ab2db130;  1 drivers
+v00000189ab27e7c0_0 .net *"_ivl_1", 0 0, L_00000189ab2d9b50;  1 drivers
+S_00000189ab283f80 .scope generate, "xorlp[1]" "xorlp[1]" 2 7, 2 7 0, S_00000189ab236420;
+ .timescale 0 0;
+P_00000189ab2383a0 .param/l "p" 0 2 7, +C4<01>;
+L_00000189ab2db900 .functor XOR 1, L_00000189ab2d9e70, L_00000189ab2d9c90, C4<0>, C4<0>;
+v00000189ab27e2c0_0 .net *"_ivl_0", 0 0, L_00000189ab2d9e70;  1 drivers
+v00000189ab27d820_0 .net *"_ivl_1", 0 0, L_00000189ab2d9c90;  1 drivers
+S_00000189ab284110 .scope generate, "xorlp[2]" "xorlp[2]" 2 7, 2 7 0, S_00000189ab236420;
+ .timescale 0 0;
+P_00000189ab237ea0 .param/l "p" 0 2 7, +C4<010>;
+L_00000189ab2db890 .functor XOR 1, L_00000189ab2d9bf0, L_00000189ab2db4f0, C4<0>, C4<0>;
+v00000189ab27db40_0 .net *"_ivl_0", 0 0, L_00000189ab2d9bf0;  1 drivers
+v00000189ab27de60_0 .net *"_ivl_1", 0 0, L_00000189ab2db4f0;  1 drivers
+S_00000189ab2842a0 .scope generate, "xorlp[3]" "xorlp[3]" 2 7, 2 7 0, S_00000189ab236420;
+ .timescale 0 0;
+P_00000189ab237ee0 .param/l "p" 0 2 7, +C4<011>;
+L_00000189ab2dbac0 .functor XOR 1, L_00000189ab2da870, L_00000189ab2d9a10, C4<0>, C4<0>;
+v00000189ab27ddc0_0 .net *"_ivl_0", 0 0, L_00000189ab2da870;  1 drivers
+v00000189ab27e540_0 .net *"_ivl_1", 0 0, L_00000189ab2d9a10;  1 drivers
+S_00000189ab284430 .scope generate, "xorlp[4]" "xorlp[4]" 2 7, 2 7 0, S_00000189ab236420;
+ .timescale 0 0;
+P_00000189ab2385e0 .param/l "p" 0 2 7, +C4<0100>;
+L_00000189ab2dbcf0 .functor XOR 1, L_00000189ab2d9f10, L_00000189ab2d96f0, C4<0>, C4<0>;
+v00000189ab27d140_0 .net *"_ivl_0", 0 0, L_00000189ab2d9f10;  1 drivers
+v00000189ab27d320_0 .net *"_ivl_1", 0 0, L_00000189ab2d96f0;  1 drivers
+S_00000189ab2d6cb0 .scope generate, "xorlp[5]" "xorlp[5]" 2 7, 2 7 0, S_00000189ab236420;
+ .timescale 0 0;
+P_00000189ab238720 .param/l "p" 0 2 7, +C4<0101>;
+L_00000189ab2dbc80 .functor XOR 1, L_00000189ab2da370, L_00000189ab2d9d30, C4<0>, C4<0>;
+v00000189ab27e5e0_0 .net *"_ivl_0", 0 0, L_00000189ab2da370;  1 drivers
+v00000189ab27eb80_0 .net *"_ivl_1", 0 0, L_00000189ab2d9d30;  1 drivers
+S_00000189ab2d6e40 .scope generate, "xorlp[6]" "xorlp[6]" 2 7, 2 7 0, S_00000189ab236420;
+ .timescale 0 0;
+P_00000189ab238760 .param/l "p" 0 2 7, +C4<0110>;
+L_00000189ab2db9e0 .functor XOR 1, L_00000189ab2daaf0, L_00000189ab2da690, C4<0>, C4<0>;
+v00000189ab27d460_0 .net *"_ivl_0", 0 0, L_00000189ab2daaf0;  1 drivers
+v00000189ab27dc80_0 .net *"_ivl_1", 0 0, L_00000189ab2da690;  1 drivers
+S_00000189ab2d6fd0 .scope generate, "xorlp[7]" "xorlp[7]" 2 7, 2 7 0, S_00000189ab236420;
+ .timescale 0 0;
+P_00000189ab284760 .param/l "p" 0 2 7, +C4<0111>;
+L_00000189ab2dba50 .functor XOR 1, L_00000189ab2db1d0, L_00000189ab2dac30, C4<0>, C4<0>;
+v00000189ab27d5a0_0 .net *"_ivl_0", 0 0, L_00000189ab2db1d0;  1 drivers
+v00000189ab27dd20_0 .net *"_ivl_1", 0 0, L_00000189ab2dac30;  1 drivers
+S_00000189ab2d7160 .scope generate, "xorlp[8]" "xorlp[8]" 2 7, 2 7 0, S_00000189ab236420;
+ .timescale 0 0;
+P_00000189ab284b20 .param/l "p" 0 2 7, +C4<01000>;
+L_00000189ab2db7b0 .functor XOR 1, L_00000189ab2daa50, L_00000189ab2d9fb0, C4<0>, C4<0>;
+v00000189ab27d500_0 .net *"_ivl_0", 0 0, L_00000189ab2daa50;  1 drivers
+v00000189ab27d0a0_0 .net *"_ivl_1", 0 0, L_00000189ab2d9fb0;  1 drivers
+S_00000189ab2d72f0 .scope generate, "xorlp[9]" "xorlp[9]" 2 7, 2 7 0, S_00000189ab236420;
+ .timescale 0 0;
+P_00000189ab284c20 .param/l "p" 0 2 7, +C4<01001>;
+L_00000189ab2db6d0 .functor XOR 1, L_00000189ab2d9dd0, L_00000189ab2dab90, C4<0>, C4<0>;
+v00000189ab27ecc0_0 .net *"_ivl_0", 0 0, L_00000189ab2d9dd0;  1 drivers
+v00000189ab27d1e0_0 .net *"_ivl_1", 0 0, L_00000189ab2dab90;  1 drivers
+S_00000189ab2d7480 .scope generate, "xorlp[10]" "xorlp[10]" 2 7, 2 7 0, S_00000189ab236420;
+ .timescale 0 0;
+P_00000189ab284b60 .param/l "p" 0 2 7, +C4<01010>;
+L_00000189ab2db820 .functor XOR 1, L_00000189ab2db310, L_00000189ab2d9790, C4<0>, C4<0>;
+v00000189ab27cf60_0 .net *"_ivl_0", 0 0, L_00000189ab2db310;  1 drivers
+v00000189ab27e680_0 .net *"_ivl_1", 0 0, L_00000189ab2d9790;  1 drivers
+S_00000189ab2d7610 .scope generate, "xorlp[11]" "xorlp[11]" 2 7, 2 7 0, S_00000189ab236420;
+ .timescale 0 0;
+P_00000189ab2847e0 .param/l "p" 0 2 7, +C4<01011>;
+L_00000189ab2dbd60 .functor XOR 1, L_00000189ab2db090, L_00000189ab2dacd0, C4<0>, C4<0>;
+v00000189ab27e180_0 .net *"_ivl_0", 0 0, L_00000189ab2db090;  1 drivers
+v00000189ab27e720_0 .net *"_ivl_1", 0 0, L_00000189ab2dacd0;  1 drivers
+S_00000189ab2d8bb0 .scope generate, "xorlp[12]" "xorlp[12]" 2 7, 2 7 0, S_00000189ab236420;
+ .timescale 0 0;
+P_00000189ab284d20 .param/l "p" 0 2 7, +C4<01100>;
+L_00000189ab2dbb30 .functor XOR 1, L_00000189ab2d9830, L_00000189ab2d9970, C4<0>, C4<0>;
+v00000189ab27e860_0 .net *"_ivl_0", 0 0, L_00000189ab2d9830;  1 drivers
+v00000189ab27e900_0 .net *"_ivl_1", 0 0, L_00000189ab2d9970;  1 drivers
+S_00000189ab2d8d40 .scope generate, "xorlp[13]" "xorlp[13]" 2 7, 2 7 0, S_00000189ab236420;
+ .timescale 0 0;
+P_00000189ab284820 .param/l "p" 0 2 7, +C4<01101>;
+L_00000189ab2db660 .functor XOR 1, L_00000189ab2da050, L_00000189ab2da0f0, C4<0>, C4<0>;
+v00000189ab27e9a0_0 .net *"_ivl_0", 0 0, L_00000189ab2da050;  1 drivers
+v00000189ab27ea40_0 .net *"_ivl_1", 0 0, L_00000189ab2da0f0;  1 drivers
+S_00000189ab2d8ed0 .scope generate, "xorlp[14]" "xorlp[14]" 2 7, 2 7 0, S_00000189ab236420;
+ .timescale 0 0;
+P_00000189ab2848e0 .param/l "p" 0 2 7, +C4<01110>;
+L_00000189ab2db740 .functor XOR 1, L_00000189ab2da550, L_00000189ab2dad70, C4<0>, C4<0>;
+v00000189ab27ce20_0 .net *"_ivl_0", 0 0, L_00000189ab2da550;  1 drivers
+v00000189ab27d8c0_0 .net *"_ivl_1", 0 0, L_00000189ab2dad70;  1 drivers
+S_00000189ab2d9470 .scope generate, "xorlp[15]" "xorlp[15]" 2 7, 2 7 0, S_00000189ab236420;
+ .timescale 0 0;
+P_00000189ab284c60 .param/l "p" 0 2 7, +C4<01111>;
+L_00000189ab2db970 .functor XOR 1, L_00000189ab2daeb0, L_00000189ab2da230, C4<0>, C4<0>;
+v00000189ab27cec0_0 .net *"_ivl_0", 0 0, L_00000189ab2daeb0;  1 drivers
+v00000189ab27d000_0 .net *"_ivl_1", 0 0, L_00000189ab2da230;  1 drivers
+# The file index is used to find the file name in the following table.
+:file_names 3;
+    "N/A";
+    "<interactive>";
+    "generate_ex.v";
